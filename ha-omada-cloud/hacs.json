@@ -1,0 +1,7 @@
+{
+  "name": "TP-Link Omada Cloud",
+  "content_in_root": false,
+  "domains": ["omada_cloud"],
+  "country": ["IT", "EU"],
+  "homeassistant": "2024.6.0"
+}
